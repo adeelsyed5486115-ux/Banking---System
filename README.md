@@ -20,3 +20,5 @@ Arrays of Objects
 Clone the repository.
 Open the project in any C++ IDE (Code::Blocks, Dev-C++, Visual Studio, etc.).
 Compile and run the program.
+# Author
+Syed Adeel Bukhari
